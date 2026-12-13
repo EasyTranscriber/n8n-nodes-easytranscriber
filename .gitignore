@@ -1,0 +1,6 @@
+dist
+node_modules
+.npmrc
+.env*
+*.tgz
+.n8n-smoke-*
